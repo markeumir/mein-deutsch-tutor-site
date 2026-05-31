@@ -1,0 +1,10 @@
+Google Play Privacy Policy URL
+
+Use this page for the Google Play Console privacy policy field:
+
+https://markeumir.github.io/mein-deutsch-tutor-site/privacy-playstore.html
+
+Reason:
+- This page now uses the same visual layout and CSS style as the main GitHub Pages site.
+- It is scoped to the Google Play Store distribution path.
+- It covers local learning data, optional external lookup tools, planned/future Google Play Billing + RevenueCat entitlement handling, data deletion, children’s privacy, GDPR/EU users, and contact details.
